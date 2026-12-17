@@ -1,0 +1,28 @@
+x='fantastic'
+
+def myfunc(x):
+	
+x='fantastic'
+
+print(myfunc)
+
+x='fantastic'
+
+def myfunc(x):
+	global x
+x='fantastic'
+
+print(myfunc)
+
+
+def myfunc(x):
+	nonlocal x
+x='fantastic'
+
+print(myfunc)
+
+def myfunc1(x):
+	nonlocal x
+x='sweet'
+
+print(myfunc1)
