@@ -1,0 +1,9 @@
+def delete_char(str,n):
+  
+    first_part = str[:n]
+    last_part = str[n+1:]
+    
+    return first_part + last_part
+
+print(delete_char('Python',4))
+print(delete_char('Phyton',5))
