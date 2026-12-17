@@ -1,0 +1,8 @@
+Assignment 2. Constructor and Object Representation
+
+Extend Book so that all required attributes are provided when an object is created.
+
+1. Implement the __init__(title, author, year) constructor.
+2. Use self to store the provided values.
+3. Implement __str__ to return a readable description.
+4. Create two instances and display them using print.

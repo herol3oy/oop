@@ -1,0 +1,8 @@
+Assignment 1. Your First Class and Object
+
+Build the first version of a book catalogue. Define a Book class and create two instances. Each instance must store its own data.
+
+1. Define an empty class called Book.
+2. Create two independent objects.
+3. Assign a title and an author to each object.
+4. Display information about both books, then change the title of only one of them.

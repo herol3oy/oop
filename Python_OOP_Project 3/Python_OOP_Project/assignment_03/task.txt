@@ -1,0 +1,8 @@
+Assignment 3. Instance Methods and Validation
+
+Add borrowing and returning operations. A book must not be borrowed twice without being returned.
+
+1. Add an available attribute with the initial value True.
+2. Implement borrow() and return_book() methods that return True or False.
+3. Prevent borrowing an unavailable book.
+4. Demonstrate two consecutive borrowing attempts followed by a return.

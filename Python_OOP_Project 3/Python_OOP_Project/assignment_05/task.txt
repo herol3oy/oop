@@ -1,0 +1,8 @@
+Assignment 5. Encapsulation and Properties
+
+Protect book data. The ISBN must be read-only, and the publication year can only be updated to a valid value.
+
+1. Replace the public year attribute with _year.
+2. Implement a validated year property.
+3. Store ISBN in _isbn and expose it through a property without a setter.
+4. Demonstrate what happens when an invalid year is provided.

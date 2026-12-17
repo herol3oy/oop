@@ -1,0 +1,8 @@
+Assignment 8. Abstraction and Class Contracts
+
+Replace the base resource type with an abstract class called LibraryItem. Every concrete resource must define its description and loan period.
+
+1. Use ABC and @abstractmethod.
+2. Declare abstract methods describe() and loan_days().
+3. Create PrintedBook and EBook classes implementing both methods.
+4. Show that direct instantiation of LibraryItem is not allowed.

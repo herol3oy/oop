@@ -1,0 +1,8 @@
+Assignment 4. Multiple Objects and Composition
+
+Create a Library class that holds a collection of books and allows users to search them by title.
+
+1. Library stores a list of Book objects.
+2. Implement add_book(book).
+3. Implement find_by_title(title) using case-insensitive matching.
+4. Implement list_titles() to display the catalogue.

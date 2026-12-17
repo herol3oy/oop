@@ -1,0 +1,8 @@
+Assignment 6. Inheritance and super()
+
+Distinguish between printed and electronic books while retaining shared data and behavior in the Book base class.
+
+1. Create the base class Book(title, author).
+2. Create PrintedBook with an additional page count.
+3. Create EBook with a file size expressed in MB.
+4. Use super().__init__ in both subclasses.

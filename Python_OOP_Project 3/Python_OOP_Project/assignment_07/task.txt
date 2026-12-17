@@ -1,0 +1,8 @@
+Assignment 7. Method Overriding and Polymorphism
+
+Implement a shared loan_days() method that returns a different loan period depending on the book type.
+
+1. Implement loan_days() in Book so that it returns 14.
+2. Override the method in PrintedBook so that it returns 28.
+3. Override the method in EBook so that it returns 7.
+4. Process all book types in a single loop without explicit type checks.

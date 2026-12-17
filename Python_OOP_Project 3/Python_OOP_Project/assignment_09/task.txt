@@ -1,0 +1,9 @@
+Assignment 9. Object Collaboration and Exceptions
+
+Implement a realistic borrowing operation: the library stores books and their availability, and invalid operations raise appropriate exceptions.
+
+1. Define a BookUnavailableError exception.
+2. Expose Book.available as a read-only property.
+3. Implement Library.borrow(title) to update the book state.
+4. Raise a meaningful exception when borrowing an unavailable or unknown book.
+5. Add a book-return operation.

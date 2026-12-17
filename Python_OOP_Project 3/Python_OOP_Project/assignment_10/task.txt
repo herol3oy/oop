@@ -1,0 +1,9 @@
+Assignment 10. Final Project: Persistent JSON Catalogue
+
+Complete the project as a functioning miniature library. Book records must be saved to JSON and restored after a restart.
+
+1. Use a common Book type with PrintedBook and EBook subclasses.
+2. Each book exposes a polymorphic loan_days() method.
+3. Implement Book.to_dict() and logic to restore the appropriate book subclass.
+4. Add save(path), load(path) and show() methods to Library.
+5. Test the result after saving and loading the records.
